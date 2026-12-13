@@ -3,13 +3,13 @@
     "number": 140,
     "state": "open",
     "merged_at": null,
-    "merge_commit_sha": "8da75ed7b0084436c2101b0d9074a91cc6f39afd"
+    "merge_commit_sha": "770914b3da7742ca0ddafa2972bafd8f17cdeccc"
   },
   {
     "number": 139,
-    "state": "open",
-    "merged_at": null,
-    "merge_commit_sha": "233421f78a541458aa246a1c3b4e3c9c5e6c1f49"
+    "state": "closed",
+    "merged_at": "2026-12-13T12:37:07Z",
+    "merge_commit_sha": "463e26c209c3f553bc5a89f64e72f281f2de5d80"
   },
   {
     "number": 138,
