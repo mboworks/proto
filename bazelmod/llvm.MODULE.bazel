@@ -22,14 +22,6 @@
 # released version now carries it, so no override is needed.
 bazel_dep(name = "toolchains_llvm", version = "1.15.0")
 
-# BCR publication for 1.15.0 is pending. Pin its official release commit; it
-# carries the Darwin toolchain compatibility for rules_cc 0.2.31.
-git_override(
-    module_name = "toolchains_llvm",
-    commit = "fa2d4ec2497e1f7ab6066b821dc3459c46f8aa3a",
-    remote = "https://github.com/bazel-contrib/toolchains_llvm",
-)
-
 llvm = use_extension("@toolchains_llvm//toolchain/extensions:llvm.bzl", "llvm", dev_dependency = True)
 llvm.toolchain(
     name = "llvm_toolchain_llvm",
