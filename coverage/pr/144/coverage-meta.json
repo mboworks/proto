@@ -2,12 +2,12 @@
   "schema": 1,
   "target": "pr/144",
   "source": {
-    "created_at": "2026-12-27T08:02:26Z",
-    "started_at": "2026-12-27T12:00:47Z",
-    "completed_at": "2026-12-27T12:02:57Z",
-    "run_id": 52078660666,
-    "run_attempt": 2,
-    "head_sha": "7cec984fa1a4c0fe6927f3488b62a6b2243f4a05"
+    "created_at": "2026-12-27T12:02:23Z",
+    "started_at": "2026-12-27T12:02:23Z",
+    "completed_at": "2026-12-27T12:40:15Z",
+    "run_id": 52105512998,
+    "run_attempt": 1,
+    "head_sha": "d8a2935989bd668108f73319cea6da77308e5821"
   },
   "coverage": {
     "lines": {
@@ -26,7 +26,10 @@
       "percent": 92.2
     }
   },
-  "pull_state": "open",
-  "reference_time": null,
-  "history": null
+  "pull_state": "merged",
+  "reference_time": "2026-12-27T12:40:18Z",
+  "history": {
+    "commit": "8114de0acd4ffb30c82ec4a6049b424f99b9c47e",
+    "position": 131
+  }
 }
